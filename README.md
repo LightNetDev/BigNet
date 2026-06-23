@@ -9,7 +9,7 @@ The media item json files are not under git version control, to keep the file fo
 Create the media items on your local machine by running:
 
 ```bash
-npm run generate
+pnpm run generate
 ```
 
 This will execute the [generate-media.mjs](./generate-media.mjs) script.

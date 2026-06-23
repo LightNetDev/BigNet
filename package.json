@@ -5,25 +5,25 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "npm run generate && astro build",
+    "build": "pnpm generate && pnpm astro build",
     "generate": "node generate-media.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
+  "packageManager": "pnpm@11.8.0",
   "dependencies": {
-    "@astrojs/react": "^4.2.7",
-    "@faker-js/faker": "^9.8.0",
-    "astro": "^6",
-    "human-id": "^4.1.1",
-    "lightnet": "^4",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
+    "@astrojs/react": "^4.4.2",
+    "@faker-js/faker": "^9.9.0",
+    "astro": "^6.4.8",
+    "human-id": "^4.2.0",
+    "lightnet": "^4.5.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
     "sharp": "^0.33.5",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.8.3"
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
-    "@types/node": "^25.5.2",
-    "wrangler": "^4.81.0"
+    "@types/node": "^25.9.4"
   }
 }

@@ -7,7 +7,7 @@ export default defineConfig({
    * Base URL of your website. This is used for tasks like identifying
    * external links and generating absolute URLs.
    */
-  site: "https://bignet.pages.dev",
+  site: "https://bignet.kuuluu.org",
   integrations: [
     /**
      * Configuration for the LightNet integration.
