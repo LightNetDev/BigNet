@@ -19,6 +19,11 @@ export default defineConfig({
        */
       title: { en: "BigNet" },
       credits: true,
+      /**
+       * BigNet has thousands of generated Media Items, so Open Graph images
+       * would add a lot of build time for previews nobody shares.
+       */
+      disableOpenGraphImages: true,
 
       /**
        * Language settings for UI and content.
